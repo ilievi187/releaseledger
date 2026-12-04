@@ -28,6 +28,10 @@ The tool records the test status you supply; it does not run tests, prove proven
 python3 -m unittest discover -s tests -v
 ```
 
+## Support
+
+If this project saves you time, you can [buy me a coffee](https://buymeacoffee.com/aurorauap) to support its development.
+
 ## License
 
 [MIT](LICENSE).
